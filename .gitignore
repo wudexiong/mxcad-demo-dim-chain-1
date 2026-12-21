@@ -1,0 +1,4 @@
+# demo 仓库：构建产物与依赖不入库（训练数据 = 源码 + README）
+node_modules/
+dist/
+*.log
